@@ -97,6 +97,10 @@ Cifras de cálculo propio sobre los datos del Congreso. Basta un solo diputado d
 - **El grupo se guarda por voto**, no solo por diputado.
 - **Los porcentajes excluyen "No vota"**, para que un solo diputado ausente no cuente como división. Son cálculo propio; los totales oficiales se muestran aparte.
 
+## Cómo se hizo
+
+Proyecto de aprendizaje de SQL. El modelo de datos y las consultas analíticas los he escrito yo, con un asistente de IA como mentor que me guiaba sin darme la solución. El código de Python (carga de datos e interfaz) lo generó el asistente y yo lo he revisado, ejecutado y verificado contra la fuente oficial.
+
 ## Limitaciones
 
 - **5 días sin JSON de votaciones**: 27/09/2023, 29/09/2023, 16/11/2023, 18/01/2024 y 02/10/2026. En la web del Congreso solo ofrecen un archivo ZIP; el del 02/10/2026 contiene solo imágenes. Esas votaciones no están en la base de datos.
